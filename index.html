@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The 6 | Bespoke Luxury Events</title>
+  <link rel="icon" type="image/png" href="logo.jpeg">
+   <link rel="stylesheet" href="style.css">
+ 
+ 
+</head>
+<body>
+
+<header>
+  <div class="logo">
+    <img src="logo.jpeg" style="width: 50px; border-radius: 50%;" />
+    <br> the six
+  </div>
+
+  <!-- Hamburger -->
+  <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+  <!-- Nav -->
+ <nav id="navMenu">
+  <a href="#services" onclick="toggleMenu()">Services</a>
+  <a href="#gallery" onclick="toggleMenu()">Portfolio</a>
+  <a href="#about" onclick="toggleMenu()">About Us</a>
+  <a href="#contact" onclick="toggleMenu()">Contact</a>
+</nav>
+</header>
+
+<section class="hero">
+  <h1>Art of Celebration</h1>
+  <p>Creating unforgettable experiences through music, art & culture.</p>
+  <div>
+    <a href="#contact" class="btn">Inquire Now</a>
+<a href="https://wa.me/923344659465" class="btn btn-outline" target="_blank">Consultation</a>  </div>
+</section>
+
+<section id="services">
+  <h2>The Expertise</h2>
+  <div class="services">
+    <div class="card">
+      <h3>Grand Weddings</h3>
+      <p>Bespoke planning for the most important day of your life, from venue sourcing to floral design.</p>
+    </div>
+    <div class="card">
+      <h3>Corporate Galas</h3>
+      <p>Elevate your brand with sophisticated product launches and high-stakes corporate networking events.</p>
+    </div>
+    <div class="card">
+      <h3>Private Soirées</h3>
+      <p>Intimate gatherings for the elite, focused on exclusivity and unparalleled guest experience.</p>
+    </div>
+  </div>
+</section>
+
+<section id="gallery">
+  <h2>Portfolio</h2>
+
+  <div class="gallery">
+
+    <img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486" alt="Luxury Wedding">
+    <img src="https://images.unsplash.com/photo-1505236858219-8359eb29e329" alt="Elegant Event">
+    <img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed" alt="Stage Lighting">
+
+    <img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b" alt="Corporate Event">
+    <img src="https://images.unsplash.com/photo-1519671482749-fd09be7ccebf" alt="Celebration Night">
+    <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87" alt="Party Lights">
+
+    <img src="https://images.unsplash.com/photo-1520854221256-17451cc331bf" alt="Wedding Decor">
+    <img src="https://images.unsplash.com/photo-1528605248644-14dd04022da1" alt="Luxury Venue">
+    <img src="https://images.unsplash.com/photo-1556761175-4b46a572b786" alt="Event Setup">
+
+  </div>
+</section>
+
+
+<section id="about">
+  <h2>About Us</h2>
+
+
+<!-- Director Section -->
+<div class="team-featured">
+  <div class="featured-card">
+    
+    <img src="director.jpg" alt="Alisha Rizvi" class="profile-pic">
+
+    <h3>Alisha</h3>
+    <span class="role">Creative Director</span>
+
+    <p class="bio">
+      Alisha Rizvi is a visionary psychologist and creative entrepreneur, known for blending human insight with impactful experiences. With a strong foundation in psychology, she brings a deep understanding of human behavior, emotions, and audience engagement into the world of event management. As the Director of the6iixx, Alisha ensures that every event goes beyond execution, transforming it into a meaningful, immersive experience that resonates with people on a deeper level.
+
+      Her journey as a multi-brand founder reflects her versatility and ambition. Alongside the6iixx, she is also behind ventures like Chateau Adorné and Zainab Abbas Official, each representing her distinct creative vision and business acumen.
+
+      This diverse portfolio allows her to approach events not just as occasions, but as curated experiences shaped by storytelling, aesthetics, and emotional connection.
+
+      Alisha’s approach is rooted in innovation, detail, and a sharp understanding of modern audiences. Whether it’s an intimate celebration or a large-scale production, she focuses on creating moments that are memorable, meaningful, and flawlessly executed. Through her leadership, the6iixx stands as a brand that represents originality, boldness, and a new standard of experiential excellence.
+    </p>
+
+  </div>
+</div>
+</div>
+
+
+
+</section>
+
+
+<section id="contact">
+  <h2>Reserve Your Date</h2>
+  <p>Our calendar fills up quickly. Please provide your details below.</p>
+  <form id="eventForm">
+    <input type="text" id="name" placeholder="Full Name" required>
+    <input type="email" id="email" placeholder="Email Address" required>
+    <select id="eventType">
+      <option value="" disabled selected>Select Event Type</option>
+      <option value="wedding">Wedding</option>
+      <option value="corporate">Corporate Gala</option>
+      <option value="private">Private Party</option>
+    </select>
+    <textarea id="message" rows="4" placeholder="Tell us about your vision..."></textarea>
+    <button type="submit" class="btn" style="width:100%">Send Inquiry</button>
+    <div id="form-status">Thank you! Our concierge will contact you shortly.</div>
+  </form>
+</section>
+
+<footer>
+  <div class="footer-container">
+    <!-- Brand Bio -->
+    <div class="footer-column">
+      <div class="logo" style="margin-bottom: 20px; color: var(--gold); letter-spacing: 5px; font-weight: bold;">THE 6</div>
+      <p>Redefining luxury event management with a focus on elegance, precision, and unforgettable experiences. From concept to execution, we handle the extraordinary.</p>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="footer-column">
+      <h4>Navigation</h4>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#gallery">Portfolio</a></li>
+        <li><a href="#contact">Inquiries</a></li>
+      </ul>
+    </div>
+
+    <!-- Services -->
+    <div class="footer-column">
+      <h4>Offerings</h4>
+      <ul>
+        <li><a href="#">Wedding Planning</a></li>
+        <li><a href="#">Corporate Galas</a></li>
+        <li><a href="#">Private Dinners</a></li>
+        <li><a href="#">Brand Launches</a></li>
+      </ul>
+    </div>
+
+    <!-- Contact Info -->
+    <div class="footer-column">
+  <h4>Connect</h4>
+  <div class="contact-detail">
+    <span>📍 bahria university</span>
+  </div>
+  <div class="contact-detail">
+    <span>📞 +92 334 4659465</span>
+  </div>
+  <div class="contact-detail">
+    <span>✉️ hello@the6events.com</span>
+  </div>
+</div>
+  </div>
+
+  <div class="footer-bottom">
+    <div>&copy; 2026 THE 6 LUXURY EVENTS. ALL RIGHTS RESERVED.</div>
+<div>
+  DESIGNED FOR EXCELLENCE • 
+  <span style="color: var(--gold);">Developed by Askari Rizvi</span>
+</div>
+  </div>
+</footer>
+
+<a href="https://wa.me/923344659465" class="whatsapp" target="_blank" title="Chat on WhatsApp">
+  <svg width="30" height="30" fill="currentColor" viewBox="0 0 16 16">
+    <path d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.933 7.933 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.898 7.898 0 0 0 13.6 2.326zM7.994 14.521a6.573 6.573 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.557 6.557 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592zm3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.729.729 0 0 0-.529.247c-.182.198-.691.677-.691 1.654 0 .977.71 1.916.81 2.049.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232z"/>
+  </svg>
+</a>
+
+<script>
+  // Simple form handling logic
+  document.getElementById('eventForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+    
+    // Disable the button
+    const btn = this.querySelector('button');
+    btn.innerText = "Sending...";
+    btn.style.opacity = "0.7";
+
+    // Simulate an API call
+    setTimeout(() => {
+      this.reset();
+      btn.innerText = "Send Inquiry";
+      btn.style.opacity = "1";
+      const status = document.getElementById('form-status');
+      status.style.display = "block";
+      
+      // Hide status after 5 seconds
+      setTimeout(() => { status.style.display = "none"; }, 5000);
+    }, 1500);
+  });
+</script>
+
+
+
+<script>
+function toggleMenu() {
+  document.getElementById("navMenu").classList.toggle("active");
+}
+</script>
+
+
+
+</body>
+</html>
